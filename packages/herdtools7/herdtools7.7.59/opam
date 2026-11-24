@@ -26,6 +26,7 @@ depends: [
   "conf-python-3" {>= "9.0.0" & with-test}
   "conf-gcc" {with-test}
 ]
+depopts: ["herdtools7-asl-pseudocode" {= "2026.06"}]
 conflicts: ["ocaml-option-bytecode-only"]
 available: os-distribution != "msys2"
 url {
